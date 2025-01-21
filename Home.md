@@ -7,3 +7,4 @@ En esta Wiki encontrarás información detallada sobre:
 - Endpoints de la API.
 - Guía de contribución.
 - FAQ y soporte.
+- Próximos pasos
